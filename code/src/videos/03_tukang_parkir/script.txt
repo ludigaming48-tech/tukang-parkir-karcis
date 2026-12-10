@@ -1,0 +1,13 @@
+[hook] Tukang parkir ini tak pernah kasih karcis, tapi motor tak pernah hilang.
+[sarto] Namanya Pak Sarto. Tiga puluh motor sehari, tanpa selembar kertas.
+[complain] Pelanggan protes: "Mana karcisnya, Pak?" Jawabnya cuma: "Nggak perlu."
+[boss] Pemilik ruko curiga: uangnya pasti masuk kantong sendiri.
+[count] Ia hitung setoran. Tiga puluh motor, sembilan puluh ribu. Pas.
+[test] Lalu ia menyuruh Rudi pura-pura mencuri motor Bu Ratna.
+[stop] Pak Sarto langsung menahannya: "Itu motor Bu Ratna. Dia belum keluar."
+[confused] Pemilik ruko bingung. Tak ada catatan di mana pun.
+[wall] Lalu ia lihat dinding pos. Penuh gambar konyol.
+[draw] Kelapa pakai helm kuning. Ayam naik motor. Satu gambar, satu pemilik.
+[explain] Pak Sarto tak menghafal plat. Ia menghafal cerita.
+[ask] Pemilik ruko pun minta karcis untuk motornya sendiri.
+[end] Pak Sarto tersenyum: "Motor Bapak? Karcisnya ada di kepala saya."

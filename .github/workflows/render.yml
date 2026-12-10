@@ -1,0 +1,104 @@
+# Render 03_tukang_parkir "Karcis di Kepala" (animated-shorts-kit engine, v2.2)
+# 55.54 dtk, 1667 frame, 1080x1920 @30fps, komposisi "Video", VIDEO=03_tukang_parkir, REMOTION_LOOK=lite.
+# Pola teruji dari repo ludigaming48-tech/majapahit-kit (render.yml, 13/13 chunk hijau):
+# Node 24, npm ci, chrome-headless-shell dari node_modules/.remotion, apt deps headless-Chrome.
+# Mode test = 30 frame pertama (validasi pipeline: frame harus tokoh/set, BUKAN blank/hitam).
+# Mode full = render MP4 penuh mode tajam + check_output.py R1-R7 + upload MP4 sebagai artifact.
+# CATATAN JUJUR: video ini BELUM punya suara (timeline VOICE_PLACEHOLDER) -> R5 check_output
+# akan FAIL ("no audio track") sampai suara narasi nyata direkam dan timeline Whisper dibuat.
+# Itu ekspektasi, bukan kegagalan render: R1-R4/R6/R7 tetap harus PASS.
+# TIDAK ada mining / crypto — ini render video biasa (Remotion + Three.js).
+name: Render 03 tukang parkir
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = 30 frame pertama; full = MP4 penuh 1667 frame + check_output"
+        required: true
+        default: test
+        type: choice
+        options: [test, full]
+      frames:
+        description: "Rentang frame mode test (diabaikan pada mode full)"
+        required: true
+        default: "0-29"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    defaults:
+      run:
+        working-directory: code
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: code/package-lock.json
+      - name: Install headless-Chrome deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 ffmpeg python3
+          python3 -c "import numpy, PIL, cv2; print('py deps OK')" || pip install --quiet numpy Pillow opencv-python-headless
+      - name: npm ci
+        run: npm ci --no-audit --no-fund
+      - name: Locate chrome-headless-shell
+        run: |
+          CHROME=$(ls node_modules/.remotion/chrome-headless-shell/*/linux64/chrome-headless-shell-linux64/chrome-headless-shell 2>/dev/null | head -1)
+          if [ -z "$CHROME" ]; then npx remotion browser ensure; CHROME=$(ls node_modules/.remotion/chrome-headless-shell/*/linux64/chrome-headless-shell-linux64/chrome-headless-shell | head -1); fi
+          echo "CHROME_EXECUTABLE=$CHROME" >> "$GITHUB_ENV"
+          test -x "$CHROME" && echo "chrome OK: $CHROME" || (echo "chrome NOT FOUND"; exit 1)
+      - name: Gates (hard=0 sebelum render)
+        run: npm run gates:parkir
+      - name: Render test frames
+        if: inputs.mode == 'test'
+        env:
+          VIDEO: 03_tukang_parkir
+          REMOTION_LOOK: lite
+          REMOTION_TMP: ${{ github.workspace }}/code/remotion-tmp
+        run: |
+          mkdir -p out/frames-test
+          npx remotion render src/index.ts Video out/chunk-test.mp4 --frames="${{ inputs.frames }}" --concurrency=2 --props=props_sharp.json
+          START="${{ inputs.frames }}"; START="${START%%-*}"
+          ffmpeg -y -v error -i out/chunk-test.mp4 -start_number "$START" out/frames-test/element-%04d.jpeg
+          echo "frames rendered:"; ls out/frames-test | wc -l
+      - name: Render full MP4 (mode tajam)
+        if: inputs.mode == 'full'
+        env:
+          VIDEO: 03_tukang_parkir
+          REMOTION_LOOK: lite
+          REMOTION_TMP: ${{ github.workspace }}/code/remotion-tmp
+        run: |
+          npx remotion render src/index.ts Video out/03_tukang_parkir_v1.mp4 --codec h264 --pixel-format=yuv420p --crf=16 --image-format=png --props=props_sharp.json
+          ls -lh out/03_tukang_parkir_v1.mp4
+          ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=noprint_wrappers=1 out/03_tukang_parkir_v1.mp4
+      - name: check_output R1-R7 (full saja; R5 diperkirakan FAIL: belum ada audio)
+        if: inputs.mode == 'full'
+        continue-on-error: true
+        run: python3 src/engine/tools/check_output.py out/03_tukang_parkir_v1.mp4 | tee out/check_output.txt; test ${PIPESTATUS[0]} -eq 0 || echo "CHECK_OUTPUT_FAIL (lihat out/check_output.txt; R5 no-audio = ekspektasi)"
+      - name: Upload artifact (test frames)
+        if: inputs.mode == 'test'
+        uses: actions/upload-artifact@v4
+        with:
+          name: parkir-test-frames
+          path: code/out/frames-test
+          retention-days: 5
+          if-no-files-found: error
+      - name: Upload artifact (full MP4 + check)
+        if: inputs.mode == 'full'
+        uses: actions/upload-artifact@v4
+        with:
+          name: parkir-v1-mp4
+          path: |
+            code/out/03_tukang_parkir_v1.mp4
+            code/out/check_output.txt
+          retention-days: 14
+          if-no-files-found: error

@@ -1,0 +1,379 @@
+  0.0  wee
+  0.3  ee
+  0.4  mee ps
+  0.8  . we mai
+  0.9  en. eee
+  1.0  speu -
+  1.1  So ini Me P Lo a
+  1.2  Le ink na ie
+  1.4  ayoleng _
+  1.6  ayo _
+  1.7  wenn
+  1.8  ben ye
+  1.9  bon oo
+  2.0  bendin a
+  2.2  ee dari
+  2.3  mo _ buen
+  2.4  _ ribuan
+  2.5  ribuan
+  2.6  : ribuan
+  2.7  ee sembel
+  2.8  a pembeli,
+  3.0  pembeli,
+  3.2  pembel
+  3.3  ae - tanpa sO
+  3.4  ee tanpa TS
+  3.5  wwe nyentuh ace
+  3.6  ayentuh a
+  3.7  ae gS ayentuh _
+  3.8  vtee i 2 ayentuh me
+  3.9  fore amare Ogre we
+  4.1  i . 7 tS Rnd
+  4.2  - wg Jutang na :
+  4.3  _ 4 : mig
+  4.5  eo an
+  4.6  cg pm,
+  4.7  _,pun.
+  4.9  Kerjanya
+  5.0  Kerja nya
+  5.1  Kerjanya
+  5.2  i, euma
+  5.3  , cuma
+  5.4  -cuma
+  5.5  selonjoran
+  5.8  _selonjoran
+  6.0  i main
+  6.1  main
+  6.2  HP,
+  6.6  - HP,
+  6.7  HP,
+  6.8  __HP,
+  6.9  cekikikan
+  7.3  sendiri,
+  8.6  a . ae
+  8.8  mrascpotuges a
+  9.1  a al ayaa
+  9.3  : ayapa
+  9.4  gap
+  9.5  or tiap -
+  9.6  ve tiap
+  9.7  _ moter:
+  9.9  os moter
+ 10.1  ae
+ 10.4  sO
+ 11.2  Pak 5
+ 11.3  Lama-lama
+ 11.9  Mas 2
+ 12.2  ojol 3
+ 12.9  ngetok
+ 13.4  jarum
+ 13.6  bensinnya:
+ 13.9  nensinnye
+ 14.0  nensinnya.
+ 14.1  vensinnyar
+ 14.2  cepet "
+ 14.3  cepet :
+ 14.4  cepet
+ 14.6  abis?"
+ 14.7  abis?" .
+ 14.8  abis?" -
+ 14.9  abis?"
+ 15.0  Di eI
+ 15.1  Di
+ 15.3  bengkel,
+ 15.8  montirnya
+ 16.3  cuma
+ 16.5  ngelirik:
+ 17.0  : : sr I. ngelirik:
+ 17.1  : . rs . n g e i ri k:
+ 17.2  . oh "Motornya
+ 17.3  . nee a Motornya
+ 17.4  . , S Motornya
+ 17.5  sy , boros,
+ 17.6  : : boros,
+ 17.7  aa boros,
+ 17.8  7 oy boros,
+ 17.9  oy boros,
+ 18.0  -, boros,
+ 18.1  . a Mas.
+ 18.2  _ Mas.
+ 18.3  7 ay Mas.
+ 18.4  : Servis,
+ 18.6  ms _ Servis,
+ 18.7  Servis,
+ 18.8  an Servis,
+ 18.9  : Servis,
+ 19.0  dua
+ 19.1  . dua
+ 19.2  ratus
+ 19.4  ribu e .
+ 19.5  . ibut
+ 19.8  ! ribue _
+ 19.9  dbus
+ 20.1  oe bayar, -
+ 20.2  bayar, -
+ 20.3  _ baiae,
+ 20.4  bayar,
+ 20.6  baya r
+ 20.7  bayar,
+ 20.8  tapi _
+ 20.9  jarumnya
+ 21.0  . ja . umnya a
+ 21.1  jarumnya
+ 21.2  jarumnya _
+ 21.3  tetep _ 4 -
+ 21.4  tetep
+ 21.6  anjlok,
+ 22.1  jadi
+ 22.4  ae balik
+ 22.5  ne balik
+ 22.6  coe
+ 22.8  "profes 7
+ 22.9  - protes, _
+ 23.0  cee protes, mo
+ 23.1  - protes, _
+ 23.2  a - dan Oo
+ 23.3  Fae
+ 23.4  _ petugasnya -
+ 23.5  _ petugasnya a
+ 23.6  _ petugasnya
+ 23.8  _ petugasnya _
+ 23.9  a nunjuk OO
+ 24.0  nunjuk a
+ 24.1  oo nunjuk _
+ 24.3  oe layar: -
+ 24.6  a layar: oo
+ 24.7  " . 1 layar -
+ 24.8  " m layar - :
+ 25.3  a r dart OSS
+ 25.4  . i i ms ss
+ 25.5  tm : 4 . nol, era
+ 25.6  . if i . , _ .
+ 25.8  . ji Pak. -
+ 25.9  wa
+ 26.0  wl: _
+ 26.1  petugas
+ 26.3  A crat-ranet J
+ 26.4  Pkt
+ 26.5  ae.
+ 26.6  Le whch a
+ 26.7  . 4 a be
+ 26.8  eo. 2
+ 26.9  al gh
+ 27.0  a oon
+ 27.2  al obs a
+ 27.4  : ae. .
+ 27.5  . we cats
+ 27.7  loon! a
+ 27.8  hoes yap
+ 28.0  pompanya, :
+ 28.2  terus :
+ 28.3  nyetempel:
+ 28.4  nyetempel: :
+ 28.6  nyetempel: A
+ 28.7  nyetempel: 4
+ 28.8  nyetempel: R
+ 28.9  nyetempel: i
+ 29.0  7 inyetémpel:
+ 29.1  inyetempel:
+ 29.2  Gayetempet
+ 29.3  "Pas!" 13
+ 29.4  wast!
+ 29.7  , a La
+ 29.9  . _ "ie aT a
+ 30.0  7 _ "cr a
+ 30.3  ae
+ 30.4  eh a ojol po
+ 30.5  en . ojo b a
+ 30.7  ojol,
+ 30.8  semuanya
+ 31.3  kirim
+ 31.5  foto
+ 31.8  jarum
+ 32.1  yang
+ 32.3  anjlok
+ 32.7  juga.
+ 33.1  sampai :
+ 33.3  sampai
+ 33.4  cuatu
+ 33.6  past :
+ 33.7  pag
+ 33.8  pagi,
+ 33.9  , pagi,
+ 34.0  pagi,
+ 34.1  Mas
+ 34.3  ojol
+ 34.6  balik
+ 34.7  balik -
+ 34.8  balik
+ 34.9  balik :
+ 35.0  bawa 7
+ 35.1  polisi
+ 35.2  polisi :
+ 35.3  polisi -
+ 35.5  polisi .
+ 35.9  kaleng 7
+ 36.2  ukur. 7
+ 36.3  ukur.
+ 36.4  ukur. m
+ 36.5  ukur. Z
+ 36.6  Tea: r
+ 36.9  TN" aed: I
+ 38.2  Mt alayarnya, -
+ 38.9  path
+ 39.0  the,
+ 39.3  Titer, a
+ 39.4  liter, a
+ 39.5  ue eee
+ 39.9  aiplaongeye
+ 40.0  aiplaougnye
+ 40.2  mt ku 2 r 7 wy .
+ 40.3  4 ad .
+ 40.5  a F, ran 9 .
+ 40.6  . e e ran a v bi
+ 40.7  - - oa ra -_ yy
+ 40.8  a : ku ran g : . t 5
+ 41.1  oer 2 4
+ 41.2  ae Tot 4
+ 41.3  BY sepotor.
+ 41.4  BY meair
+ 41.5  BS spaic .
+ 41.6  pe Sait _
+ 42.0  hid cltweras-.
+ 42.1  7 Thnerdl : 7 ba
+ 42.2  Btn
+ 42.3  : Bercing 4
+ 42.4  : Btising 4
+ 42.5  : Feu 4
+ 42.6  rue
+ 42.8  fl agikitin Ea
+ 42.9  - witane we
+ 43.0  Te pees x
+ 43.1  aaa ae
+ 43.3  n" pF vamos 7
+ 43.5  of pomgat ie . .
+ 43.6  a . am pal aS
+ 44.2  gudang,
+ 44.4  dan
+ 44.6  nemu
+ 44.9  kotak
+ 45.3  keeil
+ 45.5  nyambung
+ 46.0  ke
+ 46.1  HP,
+ 46.7  HP.
+ 46.9  Pengawasnya
+ 47.3  berhenti
+ 47.8  cekikikan.
+ 48.8  Soalnya,
+ 49.1  seainya,
+ 49.2  soainya,
+ 49.3  layar
+ 49.6  pompa
+ 49.8  pompa .
+ 49.9  enggak
+ 50.0  enggak,y -
+ 50.1  ngeliat -
+ 50.2  ngeliat
+ 50.4  ngeliat .
+ 50.5  bensin,
+ 50.6  bensin, 7
+ 50.7  bensin, -
+ 50.8  bensin,
+ 50.9  bensin, .
+ 51.0  bensin, -
+ 51.1  dia.
+ 51.2  cuma
+ 51.3  uma
+ 51.5  7 nurut
+ 51.6  art
+ 51.7  nurat
+ 51.8  nurut
+ 51.9  kabel,
+ 52.3  Labo
+ 52.5  beet
+ 52.6  Kotak
+ 52.9  he
+ 53.0  itu
+ 53.1  nyuruh
+ 53.2  surah
+ 53.3  tduruh
+ 53.4  kabelnys
+ 53.5  kabelnya
+ 53.7  kabeinya
+ 53.9  achtu ng
+ 54.1  agnung
+ 54.2  acituns
+ 54.3  Kecepeta n.
+ 54.4  kecépetan.
+ 54.5  kecepetan.
+ 54.6  cochpets n.
+ 54.7  cecepets n.
+ 54.8  kecepetan: ne
+ 54.9  kecepetan: a
+ 55.0  Angkanya s
+ 55.1  Angkanya Ay
+ 55.2  Angkanya v
+ 55.3  emée i . oe .
+ 55.4  : nant 4
+ 55.6  mula is
+ 55.7  mulai e
+ 55.8  dari we
+ 56.0  dari
+ 56.1  nol e
+ 56.2  nol we
+ 56.3  nol
+ 56.6  nol a
+ 56.9  rapt
+ 57.0  dia o
+ 57.1  lari 4 iv
+ 57.2  tae a
+ 57.6  eaten,
+ 57.7  _ alas, .
+ 57.8  aliicary -
+ 57.9  duluan
+ 58.0  bensinnya
+ 58.5  ketinggalan.
+ 59.1  sig saiat ae
+ 59.2  a eating sian ae
+ 59.3  Amp
+ 59.6  ee
+ 59.7  Sahel Sencar
+ 59.8  Salas sage oe
+ 59.9  abe enger
+ 60.0  sane 2
+ 60.5  sSeabawaanjE
+ 60.6  masa anys
+ 60.8  Dat gdiagasaya! rales
+ 60.9  ae ahghuadaya
+ 61.0  Tahghughaya
+ 61.1  sper ern
+ 61.3  os at iainge ? ain
+ 61.8  se _ r vine
+ 61.9  hae
+ 62.0  ee i
+ 62.1  ee si
+ 62.4  _ _ . rr.
+ 62.5  jet Fo
+ 62.8  dari. ir
+ 62.9  eel OE
+ 63.0  a. EX
+ 63.3  iE
+ 63.4  , ya, r
+ 63.7  me...
+ 63.9  _ Pak. e
+ 64.1  a Pak.iaamen
+ 64.5  . we
+ 64.8  peed
+ 65.3  i : cen coe . : ! .
+ 65.6  : ae : _ - ' -
+ 66.1  . : - - i aa J '
+ 66.3  - - ao . 1
+ 66.9  m : am. iF
+ 67.0  ill?
+ 67.6  RE
+ 67.9  a a: pact "
+ 68.1  JB
+ 68.2  ey ne
+ 68.3  ey 2
+ 68.6  Co
