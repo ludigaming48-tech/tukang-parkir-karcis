@@ -80,7 +80,7 @@ jobs:
           npx remotion render src/index.ts Video out/03_tukang_parkir_v1.mp4 --codec h264 --pixel-format=yuv420p --crf=16 --image-format=png --props=props_sharp.json
           ls -lh out/03_tukang_parkir_v1.mp4
           ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of default=noprint_wrappers=1 out/03_tukang_parkir_v1.mp4
-      - name: check_output R1-R7 (full saja; R5 diperkirakan FAIL: belum ada audio)
+      - name: "check_output R1-R7 (full saja; R5 diperkirakan FAIL - belum ada audio)"
         if: inputs.mode == 'full'
         continue-on-error: true
         run: python3 src/engine/tools/check_output.py out/03_tukang_parkir_v1.mp4 | tee out/check_output.txt; test ${PIPESTATUS[0]} -eq 0 || echo "CHECK_OUTPUT_FAIL (lihat out/check_output.txt; R5 no-audio = ekspektasi)"
